@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NytimesCommunity implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nytimes-community',
+		displayName: 'Nytimes Community',
 		name: 'N8nDevNytimesCommunity',
 		icon: { light: 'file:./nytimes-community.png', dark: 'file:./nytimes-community.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Get access to comments from registered users on New York Times articles. NOTE: This API is deprecated',
-		defaults: { name: 'nytimes-community' },
+		defaults: { name: 'Nytimes Community' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

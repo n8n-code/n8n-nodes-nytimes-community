@@ -53,9 +53,15 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get comments by date, Get recent user comments, Get comments by url, Get comments by user |
+<details>
+<summary><b>Default</b> (4 operations)</summary>
+
+- Get Comments by Date
+- Get Recent User Comments
+- Get Comments by URL
+- Get Comments by User
+
+</details>
 
 ---
 

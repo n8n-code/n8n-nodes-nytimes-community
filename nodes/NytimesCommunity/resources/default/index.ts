@@ -15,8 +15,8 @@ export const defaultDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET User Content By Date Json",
-					"value": "GET User Content By Date Json",
+					"name": "GET User Content By Date JSON",
+					"value": "GET User Content By Date JSON",
 					"action": "Comments by Date",
 					"description": "Comments by Date",
 					"routing": {
@@ -27,8 +27,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET User Content Recent Json",
-					"value": "GET User Content Recent Json",
+					"name": "GET User Content Recent JSON",
+					"value": "GET User Content Recent JSON",
 					"action": "Recent User Comments",
 					"description": "Recent User Comments",
 					"routing": {
@@ -39,8 +39,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET User Content Url Json",
-					"value": "GET User Content Url Json",
+					"name": "GET User Content URL JSON",
+					"value": "GET User Content URL JSON",
 					"action": "Comments by URL",
 					"description": "Comments by URL",
 					"routing": {
@@ -51,8 +51,8 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET User Content User Json",
-					"value": "GET User Content User Json",
+					"name": "GET User Content User JSON",
+					"value": "GET User Content User JSON",
 					"action": "Comments by User",
 					"description": "Comments by User",
 					"routing": {
@@ -79,7 +79,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content By Date Json"
+						"GET User Content By Date JSON"
 					]
 				}
 			}
@@ -103,13 +103,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content By Date Json"
+						"GET User Content By Date JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_api_key",
 			"type": "string",
 			"default": "",
@@ -129,7 +129,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content By Date Json"
+						"GET User Content By Date JSON"
 					]
 				}
 			}
@@ -148,13 +148,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content Recent Json"
+						"GET User Content Recent JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_api_key",
 			"type": "string",
 			"default": "",
@@ -174,7 +174,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content Recent Json"
+						"GET User Content Recent JSON"
 					]
 				}
 			}
@@ -193,13 +193,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content Url Json"
+						"GET User Content URL JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Url",
+			"displayName": "URL",
 			"name": "url",
 			"default": "",
 			"type": "string",
@@ -217,13 +217,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content Url Json"
+						"GET User Content URL JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_api_key",
 			"type": "string",
 			"default": "",
@@ -243,7 +243,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content Url Json"
+						"GET User Content URL JSON"
 					]
 				}
 			}
@@ -262,7 +262,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content User Json"
+						"GET User Content User JSON"
 					]
 				}
 			}
@@ -286,13 +286,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content User Json"
+						"GET User Content User JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_api_key",
 			"type": "string",
 			"default": "",
@@ -312,7 +312,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET User Content User Json"
+						"GET User Content User JSON"
 					]
 				}
 			}

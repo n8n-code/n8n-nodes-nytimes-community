@@ -8,7 +8,7 @@ import type {
 export class NytimesCommunityApi implements ICredentialType {
 	name = 'N8nDevNytimesCommunityApi';
 
-	displayName = 'nytimes-community API';
+	displayName = 'Nytimes Community API';
 
 	icon: Icon = { light: 'file:../nodes/NytimesCommunity/nytimes-community.png', dark: 'file:../nodes/NytimesCommunity/nytimes-community.dark.png' };
 
@@ -22,7 +22,7 @@ export class NytimesCommunityApi implements ICredentialType {
 			default: 'http://api.nytimes.com/svc/community/v3',
 			required: true,
 			placeholder: 'http://api.nytimes.com/svc/community/v3',
-			description: 'The base URL of your nytimes-community API server',
+			description: 'The base URL of your Nytimes Community API server',
 		},
 		{
 			displayName: 'API Key',
